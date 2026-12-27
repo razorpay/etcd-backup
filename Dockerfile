@@ -1,4 +1,4 @@
-FROM alpine:3.11.3
+FROM alpine:3.11.3@sha256:ab00606a42621fb68f2ed6ad3c88be54397f981a7b70a79db3d1172b11c4367d
 
 ENV ETCD_BACKUP_DIR=/backups
 ENV ETCDCLI_URL=https://storage.googleapis.com/etcd/v3.2.13/etcd-v3.2.13-linux-amd64.tar.gz
